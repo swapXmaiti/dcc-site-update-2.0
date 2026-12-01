@@ -1,0 +1,25 @@
+{
+  "name": "dcc-site",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12",
+    "lucide": "^1.85.0",
+    "pdfjs-dist": "^5.4.624"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  },
+  "engines": {
+    "node": ">=22.3.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "admin:hash": "node scripts/admin-hash.mjs",
+    "data:backup": "node scripts/data.mjs backup",
+    "data:check": "node scripts/data.mjs check",
+    "data:migrate": "node scripts/data.mjs migrate"
+  }
+}

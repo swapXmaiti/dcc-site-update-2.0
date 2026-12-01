@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "class-11",
+    "title": "Class 11 Chemistry",
+    "body": "Build the foundations for board examinations and entrance preparation through guided work in physical, organic and inorganic chemistry.",
+    "audience": "Students beginning Class 11 across WBCHSE, CBSE and ISC streams.",
+    "syllabus": "Mole concept and stoichiometry, atomic structure, periodicity, chemical bonding, thermodynamics, equilibrium, redox reactions, organic fundamentals and hydrocarbons. Ask the centre for the board-specific sequence.",
+    "approach": "Concept lessons, guided numericals, worked reaction examples, practice sets and regular doubt clearing.",
+    "batch": "Contact the Garia or Sonarpur centre for current batch days, timing and availability.",
+    "pattern": "Chapter tests include conceptual questions, calculations and board-style written answers.",
+    "duration": "Ask the centre for the current academic calendar.",
+    "faq": "Can I join during the year? Ask about current capacity and the topics already covered.\nIs entrance practice included? Discuss your JEE or NEET goals during the demo."
+  },
+  {
+    "slug": "class-12",
+    "title": "Class 12 Chemistry",
+    "body": "Prepare for Class 12 board chemistry with structured revision, reaction reasoning, and practice writing complete solutions.",
+    "audience": "Class 12 students preparing for WBCHSE, CBSE or ISC board examinations.",
+    "syllabus": "Solutions, electrochemistry, chemical kinetics, coordination chemistry, d- and f-block elements, haloalkanes, alcohols and phenols, carbonyl compounds, amines and biomolecules. Topic coverage follows the applicable board.",
+    "approach": "Mechanism-based teaching, numericals, written practice, mock tests and targeted revision.",
+    "batch": "Ask about board-specific batches at Garia or Sonarpur.",
+    "pattern": "Tests combine objective questions, short and long written answers, chemical equations and calculations.",
+    "duration": "Ask the centre for the current academic calendar.",
+    "faq": "Can I combine Class 12 and JEE or NEET preparation? Tell the centre which exam you are targeting so they can suggest the appropriate batch."
+  },
+  {
+    "slug": "jee-main",
+    "title": "JEE Main Chemistry",
+    "body": "Strengthen speed and accuracy in JEE Main chemistry through mixed practice, timed questions and error review.",
+    "audience": "Class 11 and 12 students and repeat candidates preparing for JEE Main.",
+    "syllabus": "Physical, inorganic and organic chemistry across the current JEE Main syllabus, including stoichiometry, equilibrium, kinetics, periodic trends, coordination compounds and reaction mechanisms.",
+    "approach": "Topic practice, timed mock papers, problem-solving strategies and review of common errors.",
+    "batch": "Ask the centre about current JEE batches and how they align with your board timetable.",
+    "pattern": "Practice multiple-choice and numerical-answer questions. Check the examination authority's current marking scheme each year.",
+    "duration": "Ask about dates for the current preparation batch.",
+    "faq": "Do I need to complete Class 11 first? Contact the centre for the batch appropriate to your present class and preparation level."
+  },
+  {
+    "slug": "jee-advanced",
+    "title": "JEE Advanced Chemistry",
+    "body": "Work through multistep chemistry problems that combine concepts from physical, inorganic and organic chemistry.",
+    "audience": "Students preparing for JEE Advanced who have an established foundation in JEE Main topics.",
+    "syllabus": "Integrated practice across chemical energetics, equilibrium, electrochemistry, coordination chemistry, qualitative analysis, stereochemistry and organic synthesis within the current exam syllabus.",
+    "approach": "Detailed solution discussions, past question analysis, multi-topic practice and mock test review.",
+    "batch": "Ask about Advanced practice and whether it is combined with the JEE Main batch.",
+    "pattern": "Practice several question types and scoring rules. The official JEE Advanced papers determine each year's format.",
+    "duration": "Ask about the current preparation schedule.",
+    "faq": "Can I join for Advanced practice alone? Contact the centre to discuss your preparation and batch availability."
+  },
+  {
+    "slug": "neet-ug",
+    "title": "NEET UG Chemistry",
+    "body": "Prepare for the chemistry section of NEET UG through NCERT-aligned study, revision and timed multiple-choice practice.",
+    "audience": "Class 11 and 12 students and repeat candidates targeting NEET UG.",
+    "syllabus": "Physical, organic and inorganic chemistry topics in the current NEET syllabus with emphasis on NCERT concepts, calculations, functional groups and inorganic trends.",
+    "approach": "Concept practice, reaction revision, NCERT reading guidance, MCQ drills and error analysis.",
+    "batch": "Contact the centre for current medical entrance batches.",
+    "pattern": "Timed chemistry MCQs with negative-marking practice based on the applicable examination instructions.",
+    "duration": "Ask about the current preparation schedule.",
+    "faq": "Can I book a demo before joining? Yes. Use the demo form to select NEET UG and share your preferred time."
+  }
+]

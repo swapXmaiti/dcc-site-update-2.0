@@ -1,0 +1,46 @@
+body { font-family: 'Inter', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 60%, #0f766e 100%);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 3px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        /* ---- CBT Exam Portal ---- */
+        .xin{width:100%;font-size:.8rem;padding:.6rem .8rem;border:1px solid #cbd5e1;border-radius:.6rem;background:#fff}
+        .xin:focus{outline:2px solid #14b8a6;border-color:transparent}
+        .xbtn{font-size:.75rem;font-weight:700;padding:.6rem 1rem;border-radius:.6rem;transition:background .15s}
+        .xbtn:disabled{opacity:.4;cursor:not-allowed}
+        .xbtn-p{background:#0F172A;color:#fff}.xbtn-p:hover:not(:disabled){background:#1E293B}
+        .xbtn-g{background:#0d9488;color:#fff}.xbtn-g:hover:not(:disabled){background:#0f766e}
+        .xbtn-l{background:#f1f5f9;color:#334155}.xbtn-l:hover:not(:disabled){background:#e2e8f0}
+        .xbtn-r{background:#e11d48;color:#fff}.xbtn-r:hover{background:#be123c}
+        .xopt{display:flex;gap:.75rem;align-items:flex-start;width:100%;text-align:left;font-size:.9rem;padding:.8rem 1rem;border:2px solid #e2e8f0;border-radius:.75rem;background:#fff;transition:border-color .15s,background .15s}
+        .xopt:hover{border-color:#5eead4}
+        .xopt .xk{flex:none;width:1.75rem;height:1.75rem;border-radius:9999px;border:2px solid #cbd5e1;font-size:.75rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+        .xopt.sel{border-color:#0d9488;background:#f0fdfa}
+        .xopt.sel .xk{background:#0d9488;border-color:#0d9488;color:#fff}
+        .xpal{width:2.25rem;height:2.25rem;border-radius:.5rem;font-size:.75rem;font-weight:700;border:1px solid #cbd5e1;background:#fff;color:#475569}
+        .xpal.an{background:#10b981;border-color:#10b981;color:#fff}
+        .xpal.na{background:#fb7185;border-color:#fb7185;color:#fff}
+        .xpal.mk{background:#7c3aed;border-color:#7c3aed;color:#fff}
+        .xpal.cur{box-shadow:0 0 0 2px #fff,0 0 0 4px #0F172A}
+        .xbub{width:2rem;height:2rem;border-radius:9999px;border:2px solid #cbd5e1;font-size:.75rem;font-weight:700;color:#475569;background:#fff}
+        .xbub:hover{border-color:#5eead4}
+        .xbub.sel{background:#0d9488;border-color:#0d9488;color:#fff}
+        .xtab{padding:.5rem 1rem;border-radius:.5rem;font-size:.75rem;font-weight:700;background:#fff;color:#334155;border:1px solid #e2e8f0}
+        .xtab.on{background:#0F172A;color:#fff;border-color:#0F172A}
